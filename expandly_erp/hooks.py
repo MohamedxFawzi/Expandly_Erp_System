@@ -1,5 +1,5 @@
-app_name = "graduation_erp"
-app_title = "Graduation Erp"
+app_name = "expandly_erp"
+app_title = "expandly Erp"
 app_publisher = "Grad_Proj_ERP_26/27"
 app_description = "Multi-company Retail ERP customizations for ERPNext"
 app_email = "mohamedxfawzi@gmail.com"
@@ -13,11 +13,11 @@ required_apps = ["erpnext"]
 # Each item in the list will be shown as an app in the apps page
 # add_to_apps_screen = [
 # 	{
-# 		"name": "graduation_erp",
-# 		"logo": "/assets/graduation_erp/logo.png",
-# 		"title": "Graduation Erp",
-# 		"route": "/graduation_erp",
-# 		"has_permission": "graduation_erp.api.permission.has_app_permission"
+# 		"name": "expandly_erp",
+# 		"logo": "/assets/expandly_erp/logo.png",
+# 		"title": "expandly Erp",
+# 		"route": "/expandly_erp",
+# 		"has_permission": "expandly_erp.api.permission.has_app_permission"
 # 	}
 # ]
 
@@ -25,15 +25,19 @@ required_apps = ["erpnext"]
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/graduation_erp/css/graduation_erp.css"
-# app_include_js = "/assets/graduation_erp/js/graduation_erp.js"
+app_include_css = "/assets/expandly_erp/css/expandly_erp.css"
+app_include_js = "/assets/expandly_erp/js/expandly_erp.js"
 
+website_route_rules = [
+    {"from_route": "/onboarding/<path:app_path>", "to_route": "onboarding"},
+    {"from_route": "/dashboard/<path:app_path>", "to_route": "dashboard"},
+]
 # include js, css files in header of web template
-# web_include_css = "/assets/graduation_erp/css/graduation_erp.css"
-# web_include_js = "/assets/graduation_erp/js/graduation_erp.js"
+# web_include_css = "/assets/expandly_erp/css/expandly_erp.css"
+# web_include_js = "/assets/expandly_erp/js/expandly_erp.js"
 
 # include custom scss in every website theme (without file extension ".scss")
-# website_theme_scss = "graduation_erp/public/scss/website"
+# website_theme_scss = "expandly_erp/public/scss/website"
 
 # include js, css files in header of web form
 # webform_include_js = {"doctype": "public/js/doctype.js"}
@@ -51,7 +55,7 @@ required_apps = ["erpnext"]
 # Svg Icons
 # ------------------
 # include app icons in desk
-# app_include_icons = "graduation_erp/public/icons.svg"
+# app_include_icons = "expandly_erp/public/icons.svg"
 
 # Home Pages
 # ----------
@@ -78,55 +82,55 @@ required_apps = ["erpnext"]
 
 # add methods and filters to jinja environment
 # jinja = {
-# 	"methods": "graduation_erp.utils.jinja_methods",
-# 	"filters": "graduation_erp.utils.jinja_filters"
+# 	"methods": "expandly_erp.utils.jinja_methods",
+# 	"filters": "expandly_erp.utils.jinja_filters"
 # }
 
 # Installation
 # ------------
 
-# before_install = "graduation_erp.install.before_install"
-# after_install = "graduation_erp.install.after_install"
+# before_install = "expandly_erp.install.before_install"
+# after_install = "expandly_erp.install.after_install"
 
 # Uninstallation
 # ------------
 
-# before_uninstall = "graduation_erp.uninstall.before_uninstall"
-# after_uninstall = "graduation_erp.uninstall.after_uninstall"
+# before_uninstall = "expandly_erp.uninstall.before_uninstall"
+# after_uninstall = "expandly_erp.uninstall.after_uninstall"
 
 # Integration Setup
 # ------------------
 # To set up dependencies/integrations with other apps
 # Name of the app being installed is passed as an argument
 
-# before_app_install = "graduation_erp.utils.before_app_install"
-# after_app_install = "graduation_erp.utils.after_app_install"
+# before_app_install = "expandly_erp.utils.before_app_install"
+# after_app_install = "expandly_erp.utils.after_app_install"
 
 # Integration Cleanup
 # -------------------
 # To clean up dependencies/integrations with other apps
 # Name of the app being uninstalled is passed as an argument
 
-# before_app_uninstall = "graduation_erp.utils.before_app_uninstall"
-# after_app_uninstall = "graduation_erp.utils.after_app_uninstall"
+# before_app_uninstall = "expandly_erp.utils.before_app_uninstall"
+# after_app_uninstall = "expandly_erp.utils.after_app_uninstall"
 
 # Build
 # ------------------
 # To hook into the build process
 
-# after_build = "graduation_erp.build.after_build"
+# after_build = "expandly_erp.build.after_build"
 
 # Desk Notifications
 # ------------------
 # See frappe.core.notifications.get_notification_config
 
-# notification_config = "graduation_erp.notifications.get_notification_config"
+# notification_config = "expandly_erp.notifications.get_notification_config"
 
 # Awesome Bar
 # -----------
 # Extra search results: list of dicts with label, description, route, index.
 # route: ["List", "ToDo"], "/desk/docs/some/page", or "https://example.com"
-# awesomebar_search = ["graduation_erp.search.awesomebar_results"]
+# awesomebar_search = ["expandly_erp.search.awesomebar_results"]
 
 # Permissions
 # -----------
@@ -157,47 +161,47 @@ required_apps = ["erpnext"]
 
 # scheduler_events = {
 # 	"all": [
-# 		"graduation_erp.tasks.all"
+# 		"expandly_erp.tasks.all"
 # 	],
 # 	"daily": [
-# 		"graduation_erp.tasks.daily"
+# 		"expandly_erp.tasks.daily"
 # 	],
 # 	"hourly": [
-# 		"graduation_erp.tasks.hourly"
+# 		"expandly_erp.tasks.hourly"
 # 	],
 # 	"weekly": [
-# 		"graduation_erp.tasks.weekly"
+# 		"expandly_erp.tasks.weekly"
 # 	],
 # 	"monthly": [
-# 		"graduation_erp.tasks.monthly"
+# 		"expandly_erp.tasks.monthly"
 # 	],
 # }
 
 # Testing
 # -------
 
-# before_tests = "graduation_erp.install.before_tests"
+# before_tests = "expandly_erp.install.before_tests"
 
 # Extend DocType Class
 # ------------------------------
 #
 # Specify custom mixins to extend the standard doctype controller.
 # extend_doctype_class = {
-# 	"Task": "graduation_erp.custom.task.CustomTaskMixin"
+# 	"Task": "expandly_erp.custom.task.CustomTaskMixin"
 # }
 
 # Overriding Methods
 # ------------------------------
 #
 # override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "graduation_erp.event.get_events"
+# 	"frappe.desk.doctype.event.event.get_events": "expandly_erp.event.get_events"
 # }
 #
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
 # override_doctype_dashboards = {
-# 	"Task": "graduation_erp.task.get_dashboard_data"
+# 	"Task": "expandly_erp.task.get_dashboard_data"
 # }
 
 # exempt linked doctypes from being automatically cancelled
@@ -211,13 +215,13 @@ required_apps = ["erpnext"]
 
 # Request Events
 # ----------------
-# before_request = ["graduation_erp.utils.before_request"]
-# after_request = ["graduation_erp.utils.after_request"]
+# before_request = ["expandly_erp.utils.before_request"]
+# after_request = ["expandly_erp.utils.after_request"]
 
 # Job Events
 # ----------
-# before_job = ["graduation_erp.utils.before_job"]
-# after_job = ["graduation_erp.utils.after_job"]
+# before_job = ["expandly_erp.utils.before_job"]
+# after_job = ["expandly_erp.utils.after_job"]
 
 # User Data Protection
 # --------------------
@@ -247,7 +251,7 @@ required_apps = ["erpnext"]
 # --------------------------------
 
 # auth_hooks = [
-# 	"graduation_erp.auth.validate"
+# 	"expandly_erp.auth.validate"
 # ]
 
 # Automatically update python controller files with type annotations for this app.

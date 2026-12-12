@@ -2,3 +2,6 @@ Accounting
 Retail
 Construction
 Provisioning
+Consolidation
+AI Assistant
+Expandly Core
