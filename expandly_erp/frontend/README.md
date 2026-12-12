@@ -1,16 +1,31 @@
-# React + Vite
+# frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The React app of Expandly ERP (React 19, Vite, Tailwind CSS 4, JavaScript). It is still the default Vite starter page.
 
-Currently, two official plugins are available:
+## Commands
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Run these from this folder:
 
-## React Compiler
+```bash
+yarn install --frozen-lockfile   # install dependencies
+yarn build                       # build into ../public
+yarn lint                        # run ESLint
+yarn dev                         # Vite dev server (not connected to the Frappe backend yet)
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+After `yarn build`, run `bench --site development.localhost clear-cache`.
 
-## Expanding the ESLint configuration
+## How it is served
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The build writes `js/expandly_frontend.js` and `css/expandly_frontend.css` into `expandly_erp/public`. The pages `/dashboard` and `/onboarding` (in `expandly_erp/www`) load these two files. Build output is not committed.
+
+## Structure
+
+| Folder | Contents |
+|---|---|
+| `src/app` | Router, providers, layout |
+| `src/features/<module>` | Pages and components of one module |
+| `src/components` | Shared UI components |
+| `src/hooks` | Shared React hooks |
+| `src/lib` | Frappe client, API helpers, utils |
+| `src/types` | Shared type definitions |
