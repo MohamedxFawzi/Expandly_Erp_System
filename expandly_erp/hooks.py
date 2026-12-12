@@ -25,8 +25,8 @@ required_apps = ["erpnext"]
 # ------------------
 
 # include js, css files in header of desk.html
-app_include_css = "/assets/expandly_erp/css/expandly_erp.css"
-app_include_js = "/assets/expandly_erp/js/expandly_erp.js"
+# app_include_css = "/assets/expandly_erp/css/expandly_erp.css"
+# app_include_js = "/assets/expandly_erp/js/expandly_erp.js"
 
 website_route_rules = [
     {"from_route": "/onboarding/<path:app_path>", "to_route": "onboarding"},

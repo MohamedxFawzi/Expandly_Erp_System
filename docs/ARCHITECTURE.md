@@ -23,3 +23,5 @@ expandly_erp/accounting/  <->  expandly_erp/api/accounting.py  <->  expandly_erp
 After every pull that adds a module or DocType: bench --site <your-site> migrate
 
 Note: there are TWO folders called "services". services/ (repo root) = provisioning worker, runs outside Frappe. expandly_erp/services/ = business logic inside the app.
+
+New frontend route (e.g. /reports): add expandly_erp/www/reports.html + reports.py (copy dashboard.*) and a rule in website_route_rules in hooks.py. Do NOT put a README.md inside www/ (Frappe would serve it as a page).
