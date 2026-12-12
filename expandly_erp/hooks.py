@@ -1,5 +1,5 @@
 app_name = "expandly_erp"
-app_title = "expandly Erp"
+app_title = "Expandly ERP"
 app_publisher = "Grad_Proj_ERP_26/27"
 app_description = "Multi-company Retail ERP customizations for ERPNext"
 app_email = "mohamedxfawzi@gmail.com"
