@@ -3,8 +3,8 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import path from 'node:path'
 
-export default defineConfig({
-  base: '/assets/expandly_erp/',
+export default defineConfig(({ command }) => ({
+  base: command === 'build' ? '/assets/expandly_erp/' : '/',
   plugins: [react(), tailwindcss()],
   build: {
     outDir: path.resolve(import.meta.dirname, '../public'),
@@ -19,4 +19,4 @@ export default defineConfig({
       }
     }
   }
-})
+}))
